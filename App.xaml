@@ -1,0 +1,64 @@
+﻿<?xml version="1.0" encoding="utf-8" ?>
+<Application xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="CollectionManager.App">
+    <Application.Resources>
+        <ResourceDictionary>
+            <ResourceDictionary.MergedDictionaries>
+                <ResourceDictionary Source="Resources/Styles/Colors.xaml" />
+                <ResourceDictionary Source="Resources/Styles/Styles.xaml" />
+            </ResourceDictionary.MergedDictionaries>
+
+            <Style TargetType="ContentPage">
+                <Setter Property="BackgroundColor" Value="#FBF5A7" />
+            </Style>
+
+            <Style TargetType="Button" Class="mainBtn">
+                <Setter Property="BackgroundColor" Value="#FF62BB" />
+                <Setter Property="TextColor" Value="White" />
+                <Setter Property="FontAttributes" Value="Bold" />
+                <Setter Property="Margin" Value="20" />
+                <Setter Property="HeightRequest" Value="50" />
+            </Style>
+
+            <Style TargetType="Button" Class="deleteBtn">
+                <Setter Property="BackgroundColor" Value="Transparent" />
+                <Setter Property="TextColor" Value="#B331F1" />
+                <Setter Property="FontAttributes" Value="Bold" />
+                <Setter Property="FontSize" Value="16" />
+            </Style>
+
+            <Style TargetType="Frame" Class="itemCard">
+                <Setter Property="BackgroundColor" Value="#FF97D0" />
+                <Setter Property="BorderColor" Value="#FF62BB" />
+                <Setter Property="Margin" Value="8,15" />
+                <Setter Property="Padding" Value="12" />
+                <Setter Property="CornerRadius" Value="12" />
+            </Style>
+
+            <Style TargetType="Label" Class="itemName">
+                <Setter Property="TextColor" Value="Black" />
+                <Setter Property="FontSize" Value="18" />
+                <Setter Property="FontAttributes" Value="Bold" />
+            </Style>
+
+            <Style TargetType="Label" Class="itemPrice">
+                <Setter Property="TextColor" Value="#B331F1" />
+                <Setter Property="FontSize" Value="16" />
+                <Setter Property="FontAttributes" Value="Bold" />
+            </Style>
+
+            <Style TargetType="Label" Class="itemStatus">
+                <Setter Property="TextColor" Value="#B331F1" />
+                <Setter Property="FontAttributes" Value="Italic" />
+                <Setter Property="FontSize" Value="13" />
+            </Style>
+
+            <Style TargetType="Label" Class="itemDetails">
+                <Setter Property="TextColor" Value="#333333" />
+                <Setter Property="FontSize" Value="14" />
+            </Style>
+
+        </ResourceDictionary>
+    </Application.Resources>
+</Application>
